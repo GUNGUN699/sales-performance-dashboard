@@ -1,4 +1,4 @@
-# Sales Performance DashboarD
+# Sales Performance Dashboard
 
 An end-to-end retail data analytics project analyzing sales, profitability, and regional performance using Python, Oracle SQL, and Power BI.
 
